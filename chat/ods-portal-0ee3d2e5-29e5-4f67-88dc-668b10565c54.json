@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "kind": "ods-pixel-conversation",
+  "exportedAt": "2026-12-31T10:27:10.944Z",
+  "conversation": {
+    "schema": 1,
+    "chatId": "0ee3d2e5-29e5-4f67-88dc-668b10565c54",
+    "requestId": null,
+    "inFlight": false,
+    "interrupted": false,
+    "draft": "",
+    "draftImages": [],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the edit tool one time on popout2/index.html. Never use the write tool, because the rest of the page must stay as it is.\n\nOld text:\n<script src=\"app.js\"></script>\n\nNew text:\n<script src=\"app.js\"></script>\n<script src=\"photo.js\"></script>\n\nAfter this one edit you are finished. Reply with the word Done."
+      },
+      {
+        "role": "assistant",
+        "content": "Done",
+        "status": "done",
+        "task": {
+          "schemaVersion": 4,
+          "runId": "chatcmpl_85d789ae-bf30-4e45-85ad-d0e760fe8873",
+          "startedAt": "2026-12-31T10:03:49.000Z",
+          "finishedAt": "2026-12-31T10:03:53.000Z",
+          "state": "completed",
+          "calls": 1,
+          "failures": 0,
+          "blocked": 0,
+          "truncated": false,
+          "activities": [
+            {
+              "kind": "edit",
+              "calls": 1,
+              "failures": 0,
+              "blocked": 0
+            }
+          ],
+          "events": [
+            {
+              "sequence": 1,
+              "kind": "edit",
+              "state": "completed",
+              "startedAt": "2026-12-31T10:03:52.000Z",
+              "finishedAt": "2026-12-31T10:03:52.000Z",
+              "display": {
+                "type": "tool",
+                "label": "Editing a file",
+                "detail": "popout2/index.html",
+                "sources": [],
+                "steps": [],
+                "change": {
+                  "file": "popout2/index.html",
+                  "kind": "edit",
+                  "before": "<script src=\"app.js\"></script>",
+                  "after": "<script src=\"app.js\"></script>\n<script src=\"photo.js\"></script>",
+                  "truncated": false
+                }
+              }
+            }
+          ],
+          "context": null,
+          "goal": null,
+          "projects": [
+            {
+              "schemaVersion": 1,
+              "kind": "ods-workspace-project",
+              "relativeDirectory": "Playground/popout2",
+              "observedAt": "2026-12-31T10:03:53.000Z"
+            }
+          ]
+        },
+        "publication": {
+          "bytes": 1023,
+          "entrySha256": "cc50cf0a47022ee8f7f24fe7a0c42eac27cf13b053dc95c14b309b26d7614902",
+          "files": 1,
+          "kind": "ods-pixel-workspace-preview",
+          "port": 3101,
+          "relativeDirectory": "popout2",
+          "schemaVersion": 1,
+          "sha256": "7b3cf3ac580987be66559b05bd682d2dfe9c3aeebe6aaa869343711e72696dbd",
+          "siteId": "site-7b3cf3ac580987be66559b05",
+          "url": "http://site-7b3cf3ac580987be66559b05.localhost:3101/site-7b3cf3ac580987be66559b05/"
+        },
+        "beforePublication": null
+      }
+    ],
+    "contextStart": 0,
+    "compactionRequestId": null,
+    "preview": {
+      "bytes": 1023,
+      "entrySha256": "cc50cf0a47022ee8f7f24fe7a0c42eac27cf13b053dc95c14b309b26d7614902",
+      "files": 1,
+      "kind": "ods-pixel-workspace-preview",
+      "port": 3101,
+      "relativeDirectory": "popout2",
+      "schemaVersion": 1,
+      "sha256": "7b3cf3ac580987be66559b05bd682d2dfe9c3aeebe6aaa869343711e72696dbd",
+      "siteId": "site-7b3cf3ac580987be66559b05",
+      "url": "http://site-7b3cf3ac580987be66559b05.localhost:3101/site-7b3cf3ac580987be66559b05/"
+    },
+    "workspaceOpen": false,
+    "updatedAt": 1798712778175,
+    "persistenceVersion": 2,
+    "persistenceRevision": "244315ef359c663e5f09821945982b61"
+  }
+}

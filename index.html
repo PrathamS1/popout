@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popout</title>
+<link rel="stylesheet" href="controls.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <canvas id="stage"></canvas></main>
+  <footer>
+    <h1>Popout</h1>
+    <div id="presets">
+      <button data-preset="mouse">Mouse</button>
+      <button data-preset="orbit">Orbit</button>
+      <button data-preset="sway">Sway</button>
+      <button data-preset="push">Push in</button>
+      <button data-preset="dolly">Dolly zoom</button>
+    </div>
+    <label for="strength">Depth</label>
+    <input type="range" id="strength" min="0" max="100" value="50">
+    <input type="file" id="photo" accept="image/*" aria-label="Choose a photo">
+<input type="text" id="text" maxlength="20" placeholder="Type a word" aria-label="Text behind the subject">
+<label for="place">Text depth</label>
+<input type="range" id="place" min="0" max="100" value="40">
+<p id="status">Loading</p>
+  </footer>
+  <script src="sample.js"></script><script src="shader.js"></script>
+<script src="setup.js"></script>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+<script src="words.js"></script>
+<script src="photo.js"></script>
+<script src="save.js"></script>
+</body>
+</html>

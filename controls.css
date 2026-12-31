@@ -1,0 +1,19 @@
+input {
+  accent-color: #FF6B35;
+  color: #F1EFE7;
+  font: inherit;
+}
+
+#text, #photo::file-selector-button {
+  min-height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2A2B27;
+  color: #F1EFE7;
+  font: inherit;
+}
+
+#photo {
+  width: 220px;
+}
