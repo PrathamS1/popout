@@ -1,5 +1,7 @@
 # Popout
 
+**[Try it live](https://prathams1.github.io/popout/)** | **[Watch the demo](demo.mp4)**
+
 Popout turns a flat photo into a moving 3D scene, right in your browser. You pick a photo, an AI model works out what is near and what is far, and the picture starts to move with real depth.
 
 I built it to answer one question: can a 2B model running on my own laptop write a complete, working app? Every line of code here was written by Qwen 3.5 2B inside [ODS](https://github.com/Osmantic/ODS) Portal, on a GTX 1650 with 4 GB of VRAM.
